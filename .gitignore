@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime and demo state
+runtime/
+*.log
+*.pid
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Local secrets and Cloudflare credentials
+.env
+.env.*
+!.env.example
+cert.pem
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*tunnel*.json
+*credentials*.json
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+# Dependency-free prototype. Python 3.11+ standard library is sufficient.

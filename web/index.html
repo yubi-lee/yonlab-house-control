@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#001850" />
+    <title>YOnLab House Control · AIoT Hospitality Control</title>
+    <link rel="stylesheet" href="/web/styles.css" />
+  </head>
+  <body>
+    <div id="app-shell">
+      <aside class="sidebar">
+        <div class="brand-lockup">
+          <div class="brand-mark">HC</div>
+          <div>
+            <div class="eyebrow">YONLAB</div>
+            <div class="brand-title">House Control</div>
+          </div>
+        </div>
+        <div class="sidebar-label">운영 콘솔</div>
+        <nav class="nav-list" aria-label="주요 화면">
+          <button class="nav-item active" data-nav="overview"><span class="nav-icon">⌂</span>통합 개요</button>
+          <button class="nav-item" data-nav="rooms"><span class="nav-icon">▦</span>객실 관제</button>
+          <button class="nav-item" data-nav="reservations"><span class="nav-icon">▤</span>예약·동기화</button>
+          <button class="nav-item" data-nav="devices"><span class="nav-icon">◈</span>장치·MQTT</button>
+          <button class="nav-item" data-nav="events"><span class="nav-icon">◌</span>이벤트·감사</button>
+          <button class="nav-item" data-nav="analytics"><span class="nav-icon">▥</span>에너지·프라이싱</button>
+          <button class="nav-item" data-nav="ai"><span class="nav-icon">✦</span>AI 운영지원</button>
+          <button class="nav-item" data-nav="integrations"><span class="nav-icon">⇄</span>연동센터</button>
+          <button class="nav-item" data-nav="lab"><span class="nav-icon">◇</span>시나리오 랩</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="secure-note"><span class="secure-dot"></span><div><strong>LOCAL API</strong><small>외부 계정·개인정보 없음</small></div></div>
+          <div class="version-note">YOnLab Engineering Demo<br />v0.2 · 2026.08</div>
+        </div>
+      </aside>
+
+      <main class="main-shell">
+        <header class="topbar">
+          <div class="breadcrumb"><span>YOnLab House Control</span><b>/</b><strong id="page-title">통합 개요</strong></div>
+          <div class="topbar-actions">
+            <div class="live-status" aria-label="로컬 API 상태"><span class="pulse"></span><span>LOCAL API</span></div>
+            <div class="sim-badge">SIMULATED ADAPTERS</div>
+            <label class="role-switch">현재 역할 <select id="role-select" aria-label="현재 운영 역할"><option value="operator">운영자</option><option value="admin">관리자</option><option value="partner">협력사</option></select></label>
+            <button class="avatar" title="현재 사용자">YL</button>
+          </div>
+        </header>
+        <section id="view" class="content-area" aria-label="현재 운영 화면"></section>
+      </main>
+    </div>
+    <div id="toast-root" class="toast-root" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="modal-root"></div>
+    <script src="/web/app.js"></script>
+  </body>
+</html>
